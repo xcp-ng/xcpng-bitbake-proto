@@ -1,3 +1,3 @@
 inherit xcp-ng-rpm
 
-SRCREV = "2997c9276b09cfcde4b8a4147e1bd5f5655db013"
+SRCREV = "c36749cb5abc8d80759a4ef85137066d84671083"
