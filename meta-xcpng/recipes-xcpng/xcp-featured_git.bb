@@ -1,6 +1,6 @@
 inherit xcp-ng-rpm
 
-SRCREV = "4ca137355c888fec0125b362683453ef22960531"
+SRCREV = "456df843c49a3b9860fa2170a158448dfb351304"
 
 DEPENDS = " \
   xs-opam-repo \

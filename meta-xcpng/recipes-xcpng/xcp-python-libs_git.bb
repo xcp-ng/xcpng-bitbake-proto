@@ -1,5 +1,5 @@
 inherit xcp-ng-rpm
 
-SRCREV = "72d403ae2ee8932cc350ca950d0c255375992c24"
+SRCREV = "0243b42ccc0530851f97abe992d6026132ad1e91"
 
 RDEPENDS = "biosdevname"
