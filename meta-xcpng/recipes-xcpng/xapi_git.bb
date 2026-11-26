@@ -33,6 +33,11 @@ RDEPENDS += " \
 #  kpatch \
 #
 
+# xenopsd
+RDEPENDS += " \
+  swtpm \
+"
+
 # xenopsd-xc
 RDEPENDS += " \
   xcp-ng-generic-lib \
