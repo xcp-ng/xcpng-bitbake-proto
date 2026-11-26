@@ -1,6 +1,6 @@
 inherit xcp-ng-rpm
 
-SRCREV = "7e0e3b8366a94f41d21a5ae48c1768ecc74e223a"
+SRCREV = "fafb1321f1547650cd1565fd9d335b444a65fdd5"
 
 RDEPENDS = " \
 xcp-ng-release \
@@ -8,7 +8,9 @@ xcp-ng-config \
 kernel \
 blktap \
 guest-templates-json \
+kexec-tools \
 varstored \
+vcputune \
 vncterm \
 xapi \
 xo-lite \
@@ -16,6 +18,7 @@ xsconsole \
 xcp-ng-pv-tools \
 xcp-ng-xapi-plugins \
 xcp-featured \
+xen-crashdump-analyser \
 "
 
 # pulls qemu, not yet on aarch64
