@@ -1,5 +1,5 @@
 inherit xcp-ng-rpm
 
-SRCREV = "51d8fa17a1b06a7a5e39f2652a4150d08307705c"
+SRCREV = "09d719cb99cbcac681e86d8784274466ae141ac7"
 
 DEPENDS += "ipxe"
