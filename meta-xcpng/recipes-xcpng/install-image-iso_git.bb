@@ -36,7 +36,7 @@ do_build() {
         -d "${B}" \
         -d "${DEPLOY_DIR_IMAGE}" \
         "9.0" \
-        -- /external/$(basename ${S})/scripts/create-iso.sh \
+        -- /bin/bash -x /external/$(basename ${S})/scripts/create-iso.sh \
            --verbose \
            --pkgtool dnf \
            --arch ${RPM_ARCH} \
