@@ -1,6 +1,6 @@
 inherit xcp-ng-rpm
 
-SRCREV = "2e9410ec68c9039163848637f41b150975af9d80"
+SRCREV = "557ec98ce00d93a59a8a38bf1ed1aba2a5c6a016"
 RPM_BRANCH = "ydi/9"
 
 RDEPENDS = " \
@@ -8,6 +8,7 @@ xcp-ng-release \
 xcp-ng-config \
 kernel \
 blktap \
+grub \
 guest-templates-json \
 kexec-tools \
 varstored \
