@@ -1,6 +1,6 @@
 inherit xcp-ng-rpm
 
-SRCREV = "8c93ac1b6f6d75ef9c12d554130dbe4abd51ea4d"
+SRCREV = "4039b669575cca68782282f1f271da3a692ba31b"
 
 DEPENDS += "xen kernel"
 
