@@ -1,6 +1,6 @@
 inherit xcp-ng-rpm
 REPONAME = "grub"
 
-# https://github.com/xcp-ng-rpms/grub/pull/7
-SRCREV = "54405fe5eaa86303a1a3cc4b19340bf8cbab4031"
+# https://github.com/xcp-ng-rpms/grub/pull/6
+SRCREV = "e11e9b50d53a1afb485e7561a1c6818c91e913ba"
 RPM_BRANCH = "XCPNG-3614/master"
