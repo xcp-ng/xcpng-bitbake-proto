@@ -8,6 +8,7 @@ xcp-ng-release \
 xcp-ng-config \
 kernel \
 blktap \
+grub \
 guest-templates-json \
 kexec-tools \
 varstored \
