@@ -1,6 +1,7 @@
 inherit xcp-ng-rpm
 
 SRCREV = "8f253e5ac45e6ee467edb08e7bbd36ed03b8b2dc"
+RPM_BRANCH = "sm-3.2.12-9.0"
 
 DEPENDS = "python-bitarray"
 

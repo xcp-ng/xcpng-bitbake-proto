@@ -14,15 +14,18 @@ for f in *bb; do
     p=${f%.bb}
     p=${p%_git}
     echo -n "$p ... "
-    master=$(git ls-remote https://github.com/xcp-ng-rpms/$p refs/heads/master|cut -f1)
-    ydi9=$(git ls-remote https://github.com/xcp-ng-rpms/$p refs/heads/ydi/9|cut -f1)
-    if [ -n "$ydi9" ]; then
-        echo -n "ydi/9 ... "
-        ref=$ydi9
+    refline=$(git grep RPM_BRANCH "$f" || true)
+    if [ -z "$refline" ]; then
+        refname=master
     else
-        echo -n "master ... "
-        ref=$master
+        refname=$(echo "$refline" | cut -d'"' -f2)
     fi
+    ref=$(git ls-remote https://github.com/xcp-ng-rpms/$p refs/heads/$refname|cut -f1)
+    if [ -z "$ref" ]; then
+        echo -n "ERROR $refname not found!"
+        continue
+    fi
+    echo -n "$refname ... "
     if [ $rev = $ref ]; then
         echo uptodate
     else

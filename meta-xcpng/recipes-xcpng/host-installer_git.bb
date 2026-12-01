@@ -1,6 +1,7 @@
 inherit xcp-ng-rpm
 
 SRCREV = "f5409ea11b29a1a891e8f442d1075312226e7ff5"
+RPM_BRANCH = "ydi/9-11.2"
 
 DEPENDS += "xcp-python-libs"
 
