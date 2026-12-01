@@ -1,6 +1,6 @@
 inherit xcp-ng-rpm
 
-SRCREV = "81304d5b587410440cbff16849e08443f94cf6cc"
+SRCREV = "f5409ea11b29a1a891e8f442d1075312226e7ff5"
 
 DEPENDS += "xcp-python-libs"
 
