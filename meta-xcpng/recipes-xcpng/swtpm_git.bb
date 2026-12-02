@@ -1,3 +1,4 @@
 inherit xcp-ng-rpm
 
-SRCREV = "37ff261a9d1c2e81754f594dcffa95c521380590"
+SRCREV = "a2fd610111bca06ca23b13c1b5bd8a8b27406064"
+RPM_BRANCH = "9.0-import_swtpm-0.7.5-1.xs9.src.rpm"
