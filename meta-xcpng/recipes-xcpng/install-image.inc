@@ -2,4 +2,4 @@
 inherit rpm-depends
 
 SRC_URI = "git://github.com/xcp-ng/create-install-image;protocol=https;nobranch=1"
-SRCREV = "e48ad129a508cc4fc807eb6d0c89014b79e68be6"
+SRCREV = "a5462c9debfbe651ea6d389daae452f58b11a9b3"
