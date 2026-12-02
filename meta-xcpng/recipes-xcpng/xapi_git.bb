@@ -3,7 +3,7 @@ inherit xcp-ng-rpm
 XCPNGDEV_BUILD_OPTS += "--debug"
 
 # FIXME: update EXTRA_UPSTREAM_RDEPENDS:append:x86_64 when we bump this
-SRCREV = "0d84838e6d130fa0b9aff0e63941609bd52bd154"
+SRCREV = "34a06ac1b7124b147acb5261f0dde6c9ad026f92"
 RPM_BRANCH = "ydi/9-wip"
 SRCREV:aarch64 = "59073c0986105fae3f348c8ba8293b34c167d783"
 
