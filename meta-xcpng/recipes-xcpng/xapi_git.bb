@@ -1,10 +1,13 @@
 inherit xcp-ng-rpm
 
+inherit patch
+addtask patch before do_fetch_upstream_builddeps
+SRC_URI += "file://0001-HACK-out-a-Requires-for-bb-proto.patch"
+
 XCPNGDEV_BUILD_OPTS += "--debug"
 
 # FIXME: update EXTRA_UPSTREAM_RDEPENDS:append:x86_64 when we bump this
-SRCREV = "34a06ac1b7124b147acb5261f0dde6c9ad026f92"
-RPM_BRANCH = "ydi/9-wip"
+SRCREV = "a8638bd9777e76493a12387151ddd3c6b5c90935"
 SRCREV:aarch64 = "59073c0986105fae3f348c8ba8293b34c167d783"
 
 # add "noshared" to let git-describe work in the container, for the "-dirty" workaround

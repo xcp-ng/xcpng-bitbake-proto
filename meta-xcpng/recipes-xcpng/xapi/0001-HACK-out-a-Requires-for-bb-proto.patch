@@ -1,0 +1,26 @@
+From 34a06ac1b7124b147acb5261f0dde6c9ad026f92 Mon Sep 17 00:00:00 2001
+From: Yann Dirson <yann.dirson@vates.tech>
+Date: Mon, 1 Dec 2025 16:01:34 +0100
+Subject: [PATCH] HACK out a Requires for bb proto
+
+---
+ SPECS/xapi.spec | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+diff --git a/SPECS/xapi.spec b/SPECS/xapi.spec
+index dff63c3..4450fc1 100644
+--- a/SPECS/xapi.spec
++++ b/SPECS/xapi.spec
+@@ -118,7 +118,8 @@ Requires: xenopsd-xc
+ Requires: xapi-xe
+ Requires: wsproxy
+ Requires: squeezed
+-Requires: xcp-featured
++# XCP-ng: temporary hack to break dependency in WiP bitbake recipes
++#Requires: xcp-featured
+ Requires: initscripts
+ Requires: hwdata
+ Requires: /usr/sbin/ssmtp
+-- 
+2.47.3
+
