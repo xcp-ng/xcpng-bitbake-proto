@@ -1,6 +1,6 @@
 inherit xcp-ng-rpm
 
-SRCREV = "2e9410ec68c9039163848637f41b150975af9d80"
+SRCREV = "b0c2e03a4b96a2e271c64d9c771685e47024adbb"
 RPM_BRANCH = "ydi/9"
 
 RDEPENDS = " \
@@ -21,6 +21,7 @@ xcp-ng-pv-tools \
 xcp-ng-xapi-plugins \
 xcp-featured \
 xen-crashdump-analyser \
+xenserver-status-report \
 "
 
 # pulls qemu, not yet on aarch64
