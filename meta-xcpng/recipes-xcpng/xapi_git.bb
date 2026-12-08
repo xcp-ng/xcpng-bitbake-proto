@@ -7,7 +7,7 @@ SRC_URI += "file://0001-HACK-out-a-Requires-for-bb-proto.patch"
 XCPNGDEV_BUILD_OPTS += "--debug"
 
 # FIXME: update EXTRA_UPSTREAM_RDEPENDS:append:x86_64 when we bump this
-SRCREV = "a8638bd9777e76493a12387151ddd3c6b5c90935"
+SRCREV = "c42f8bd7518f95a3c604f0fe5b657987c1e9029b"
 SRCREV:aarch64 = "59073c0986105fae3f348c8ba8293b34c167d783"
 
 # add "noshared" to let git-describe work in the container, for the "-dirty" workaround
