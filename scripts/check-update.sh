@@ -20,11 +20,16 @@ for f in *bb; do
     else
         refname=$(echo "$refline" | cut -d'"' -f2)
     fi
-    ref=$(git ls-remote https://github.com/xcp-ng-rpms/$p refs/heads/$refname|cut -f1)
-    if [ -z "$ref" ]; then
-        echo -n "ERROR $refname not found!"
-        continue
-    fi
+    while true; do
+        ref=$(git ls-remote https://github.com/xcp-ng-rpms/$p refs/heads/$refname|cut -f1)
+        if [ -z "$ref" ]; then
+            echo -n "ERROR $refname not found! ... "
+            # retry with master
+            refname=master
+            continue
+        fi
+        break
+    done
     echo -n "$refname ... "
     if [ $rev = $ref ]; then
         echo uptodate
