@@ -11,7 +11,7 @@ EXTRA_UPSTREAM_DEPENDS:aarch64 = " \
 ${FEDORA_ARCHIVE_MIRROR}/releases/40/Everything/aarch64/os/Packages/p/python3-mock-4.0.3-12.fc40.noarch.rpm \
 "
 
-RDEPENDS = "xcp-ng-release xcp-ng-config python-bitarray"
+RDEPENDS = "xcp-ng-release xcp-ng-config python-bitarray lvm2"
 
 EXTRA_UPSTREAM_RDEPENDS = " \
 ${ALMA_EPEL_MIRROR}/10.2/x86_64_v2/Packages/libcgroup-tools-3.0-10.el10_2.alma_altarch.x86_64_v2.rpm \
