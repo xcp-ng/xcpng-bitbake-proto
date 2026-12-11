@@ -1,6 +1,7 @@
 inherit xcp-ng-rpm
 
-SRCREV = "3bbe7ce23753f655320b4a7f7391bdad7b6dbe64"
+SRCREV = "0de155b8f4bd313e063bad25d8f53d7ae386034a"
+RPM_BRANCH = "ydi/9"
 
 RDEPENDS = " \
 xcp-ng-release \
