@@ -1,6 +1,6 @@
 inherit xcp-ng-rpm
 
-SRCREV = "baaf2596891daadc16c782843f421550fed2165d"
+SRCREV = "c8f69148bd4c9b3cb305b59006e8b96110905763"
 # FIXME why does kabichk with "required file not found"?
 XCPNGDEV_BUILD_OPTS = " \
   --rpmbuild-opts='--without kabichk' \
