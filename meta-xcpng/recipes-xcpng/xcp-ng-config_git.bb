@@ -1,4 +1,4 @@
 inherit xcp-ng-rpm
 
-SRCREV = "d2aac18b57f878e166977f09364dac612bde7933"
+SRCREV = "cad1a0c4f2fee37b7daa25054a13bae57bd9bf2f"
 RPM_BRANCH = "repos"
