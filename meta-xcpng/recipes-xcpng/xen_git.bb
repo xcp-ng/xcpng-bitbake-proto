@@ -4,7 +4,9 @@ inherit patch
 addtask patch before do_fetch_upstream_builddeps
 SRC_URI += "file://0001-WIP-temporarily-comment-out-dependency-on-qemu.patch"
 
-SRCREV = "569462d4ff5ad8414a22f14e1ba282abe8a65d1f"
+SRCREV = "de6b746d82770ea1114375538ccea6ee3063aea5"
+RPM_BRANCH = "cop/9-XCPNG-4183"
+
 SRCREV:aarch64 = "7c96929f152d85fda69088c8c876ad75d6a6cc39"
 
 DEPENDS += "ocaml ocaml-findlib libempserver"
