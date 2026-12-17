@@ -1,6 +1,6 @@
 inherit xcp-ng-rpm
 
-SRCREV = "90e4d80cba42ca0ab5a6e28f1eba53786ec24dcb"
+SRCREV = "5f306228b34fd52d121be8beec27af87e59c8c13"
 RPM_BRANCH = "gln/presets"
 
 # do not pull xcp-ng-release
