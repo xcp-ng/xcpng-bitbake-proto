@@ -10,6 +10,7 @@ xcp-python-libs \
 biosdevname \
 dmv-utils \
 grub \
+lvm2 \
 "
 
 # FIXME: newer syslinux seems to work differently, and newer grub is named differently
