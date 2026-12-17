@@ -23,18 +23,18 @@ _deploy_rpm() {
     rpmname=$(basename "$dir")
     # get each package once only
     [ ! -r "${TESTREPO_DIR}/$rpmname" ] || return 0
-    cp -la "$dir/RPMS" "${TESTREPO_DIR}/$rpmname"
+    cp -vla "$dir/RPMS" "${TESTREPO_DIR}/$rpmname"
     # get rid of files making RPMS a yum repo
     rm -rf "${TESTREPO_DIR}/$rpmname/repodata" "${TESTREPO_DIR}/$rpmname/"*.repo
 
     if [ -r "$dir/rdeps-extra" ]; then
         mkdir -p "${TESTREPO_DIR}/extra"
-        cp -la "$dir/rdeps-extra/"*.rpm "${TESTREPO_DIR}/extra/"
+        cp -vla "$dir/rdeps-extra/"*.rpm "${TESTREPO_DIR}/extra/"
     fi
     rpms=$(echo "$dir/rdeps-upstream/"*.rpm)
     if [ "$rpms" != "$dir/rdeps-upstream/*.rpm" ]; then
         mkdir -p "${TESTREPO_DIR}/upstream"
-        cp -la $rpms "${TESTREPO_DIR}/upstream/"
+        cp -vla $rpms "${TESTREPO_DIR}/upstream/"
     fi
     for dep in "$dir/rdeps-managed"/*; do
         [ -d "$dep" ] || continue
