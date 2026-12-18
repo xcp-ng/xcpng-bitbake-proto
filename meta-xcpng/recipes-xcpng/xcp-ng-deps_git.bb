@@ -1,7 +1,8 @@
 inherit xcp-ng-rpm
 
-SRCREV = "e70e17a0596bd15a6b7291acb4172a46463f1dbd"
-RPM_BRANCH = "ydi/9"
+# TODO: https://github.com/xcp-ng-rpms/xcp-ng-deps/pull/19
+SRCREV = "6da320e072b8827bc68d96283c04b7279e5a9d9b"
+RPM_BRANCH = "pcoval/ydi/9/master"
 
 RDEPENDS = " \
 xcp-ng-release \
